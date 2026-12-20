@@ -1,0 +1,17 @@
+{
+  "name": "catur-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Catur Pro dengan mabar online lewat WebSocket",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chess.js": "0.10.3",
+    "ws": "^8.18.0"
+  }
+}
